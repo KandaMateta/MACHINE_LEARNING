@@ -42,10 +42,3 @@ HW8_Checkpoints/
 ```
 
 The CNN files may also be placed in My Drive or the working directory. ResNet checkpoints remain on the original Google Drive and are not included in this notebook. To train missing models or resume incomplete checkpoints, set `ALLOW_TRAINING = True`. If only the original partial baseline checkpoint `resnet_baseline.pth` exists, the notebook copies it to the resumed filename before continuing. ResNet progress is saved every ten epochs. Do not use untrusted checkpoint files.
-
-Colab disconnected during the baseline at epoch 190; the model, optimizer, and history were restored and training resumed. Original and resumed data loader worker settings differed, and runtime conditions were not controlled. The cleaned notebook is syntax-checked but has not been rerun end to end. Retraining from scratch may produce different results.
-
-## Source
-
-[Homework 8 course repository](https://github.com/KandaMateta/MACHINE_LEARNING/tree/main/HomeWork_8)
-
